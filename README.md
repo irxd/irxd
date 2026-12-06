@@ -8,6 +8,7 @@
    <a href="#-workbench">workbench/</a>                  keyboards, repairs               &lt;DIR&gt;
    <a href="#-day_job">day_job/</a>                    frontend · 10 yrs                &lt;DIR&gt;
    <a href="#-side_quest">side_quest/</a>                 personal tools                   &lt;DIR&gt;
+   <a href="https://ko-fi.com/irxd">ko-fi</a>                       buy me a coffee                  &lt;LNK&gt;
  --------------------------------------------------------------------
   (X) open    (O) back    (/\) menu    ([]) mark
 </pre>
@@ -40,10 +41,12 @@ When I'm not inside a screen, I'm usually holding a soldering iron. I experiment
 **🛠️ On the bench**
 
 ```
- idle         bench is clear, picking the next game
+ wip          Sengoku Musou: Sanada Maru EN    English translation patch
+ planned      Gundam Breaker 2 EN              English translation patch
+ planned      One Piece Pirate Warriors 2 EN   English translation patch
 ```
 
-<sub>Want to help with translation, testing, or proofreading? Open an issue on the repo, every bit helps.</sub>
+<sub>Want to help with translation, testing, or proofreading? Open an issue on the repo, every bit helps. If a patch saved you some time, you can also <a href="https://ko-fi.com/irxd">buy me a coffee on Ko-fi</a> ☕</sub>
 
 ---
 
@@ -86,6 +89,8 @@ Things I build because I want them to exist:
 - 🦴 **[Scavender](https://scavender.mhirsd.com)**: a hand-drawn, 2.5D point-and-click survival adventure made with Three.js. 🏆 Ranked **#81 out of 945** submissions at [Vibe Jam 2026](https://vibejam.com/).
 
 ---
+
+☕ If you like my work and want to support me, you can [buy me a coffee on Ko-fi](https://ko-fi.com/irxd).
 
 <pre><a href="#shell">&gt; (O) back to the surface</a></pre>
 
