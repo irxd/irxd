@@ -38,14 +38,6 @@ When I'm not inside a screen, I'm usually holding a soldering iron. I experiment
 | 🎮 Port | [**Guitar Hero Vita**](https://github.com/irxd/guitar-hero-vita) | *Guitar Hero* (PS2, 2005) running natively on the Vita at 60 FPS, with rear-touch strumming and shake-for-whammy |
 | 🔌 Plugin | [**PadUnlock**](https://github.com/irxd/pad-unlock) | Kernel plugin that unlocks the lockscreen with a button press instead of a swipe |
 
-**🛠️ On the bench**
-
-```
- wip          Sengoku Musou: Sanada Maru EN    English translation patch
- planned      Gundam Breaker 2 EN              English translation patch
- planned      One Piece Pirate Warriors 2 EN   English translation patch
-```
-
 <sub>Want to help with translation, testing, or proofreading? Open an issue on the repo, every bit helps. If a patch saved you some time, you can also <a href="https://ko-fi.com/irxd">buy me a coffee on Ko-fi</a> ☕</sub>
 
 ---
